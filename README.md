@@ -27,6 +27,16 @@ npm run dev
 
 Abre en `http://localhost:5173`.
 
+## Tests
+
+```bash
+npm test
+```
+
+Cubren el estimador de envío, que es donde un error se cobra plata de más o de
+menos: la zona según el código postal (incluido el formato con letras, B1744BXA),
+el peso del carrito por rubro y el piso de medio kilo del Correo.
+
 ## Cómo está armado
 
 ```
