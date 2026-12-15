@@ -7,6 +7,17 @@ la tienda anda sin backend; Supabase es opcional y solo se usa para el panel de 
 Es un proyecto real para un emprendimiento ([@tienda.cherry.club](https://www.instagram.com/tienda.cherry.club/)),
 no un demo.
 
+[Ver la tienda](https://camiloquirogadev.github.io/cherry-club/)
+
+![Catálogo de Cherry Club con filtros por rubro y tarjetas de producto con precio](docs/captura-tienda.png)
+
+<details>
+<summary>Portada</summary>
+
+![Portada de Cherry Club, con el logo y los accesos a la tienda y al pedido por WhatsApp](docs/captura-inicio.png)
+
+</details>
+
 ## Correr en local
 
 ```bash
@@ -26,6 +37,7 @@ src/
   context/CartContext    estado del carrito
   lib/shipping.js        estimador de envío por zona (fallback)
 public/img/              fotos de los productos
+docs/                    capturas
 ```
 
 Rutas: `/` (inicio), `/tienda` (catálogo con filtros), `/contacto` (form que abre WhatsApp),
@@ -66,7 +78,7 @@ backend. Como opcionales hay dos Edge Functions de Supabase:
 
 Las Edge Functions validan precios contra Supabase y no aceptan precios enviados por el
 navegador. Configurá `SITE_ORIGIN` como secret de Supabase con el origen exacto del sitio
-publicado (por ejemplo `https://camiloquirogadev.github.io`).
+publicado (`https://camiloquirogadev.github.io`).
 
 ## SEO
 
@@ -83,3 +95,8 @@ sola vez.
 Detalle: en build, `vite.config.js` usa `base: /cherry-club/` y el Router toma ese basename, así
 que las rutas andan igual en local (`/`) que en Pages (`/cherry-club/`). El `public/404.html`
 redirige las subrutas al index para que refrescar no tire error.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE). Las fotos de los productos y la marca Cherry Club no entran en
+la licencia.
